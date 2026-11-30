@@ -4162,7 +4162,7 @@ z-index: -1;
 width: 100%;
 background-image: radial-gradient(circle, rgba(#1c1c1c) 1px, transparent 1px);
 
-border-radius: 32px;
+border-radius: 0px 0px 32px 32px;
 border: #1c1c1c20 solid 1px;
 background-color: #1c1c1c70;
 background-image: radial-gradient(circle, rgba(28, 28, 28, 0.13) 1px, transparent 1.4px);
@@ -4171,6 +4171,7 @@ background-image: radial-gradient(circle, rgba(28, 28, 28, 0.13) 1px, transparen
 
 
 overflow-y: hidden;
+
 
 }
 
@@ -4181,21 +4182,29 @@ overflow-x: visible;
 overscroll-behavior-y: contain;
 -webkit-overflow-scrolling: touch;
 min-height: 280px;
-padding: 80px 32px 32px 32px;
+padding: 32px 32px 32px 32px;
+
+
+
 }
 
 .drag{
   display: flex;
   gap: 8px;
   align-items: center;
-  margin-bottom: 16px;
+  border-bottom: #1c1c1c20 solid 1px;
+  background-color: #1c1c1c90;
+  width: 100%;
+  padding: 16px 20px ;
+  border-radius: 32px 32px 0px  0px;
+  margin-top: 32px;
 
   h6{
-    color: #1c1c1c80;
+    color: #ffffff;
   }
 
   svg{
-    stroke: #1c1c1c80;
+    stroke: #ffffff;
   }
 }
 
