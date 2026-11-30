@@ -1878,26 +1878,20 @@ blog
   overflow: hidden;
   -webkit-transition: 0.4s cubic-bezier(0, 0, 0.3642, 1);
   transition: 0.4s cubic-bezier(0, 0, 0.3642, 1);
+  opacity: 0%;
   
   h5{
     color: #ffffff;
     margin-bottom: 8px;
   }
-  div{
-    height: 0px;
-    overflow: hidden;
-  }
+  
 
   
 }
 
 .blur-container:hover {
   
-  div{
-    height: fit-content;
-   overflow: visible;
-  }
-
+  opacity: 100%;
   
 }
 
@@ -1906,9 +1900,7 @@ blog
 
 @media screen and (max-width: 768px) {
   .blur-container {
-    
-   height: fit-content;
-   overflow: visible;
+  opacity: 100%;
     
   }
 }
