@@ -4183,7 +4183,12 @@ overscroll-behavior-y: contain;
 -webkit-overflow-scrolling: touch;
 min-height: 280px;
 padding: 32px 32px 32px 32px;
+scrollbar-width: none;
 
+
+scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
 
 
 }
@@ -4198,6 +4203,8 @@ padding: 32px 32px 32px 32px;
   padding: 16px 20px ;
   border-radius: 32px 32px 0px  0px;
   margin-top: 32px;
+
+  
 
   h6{
     color: #ffffff;
