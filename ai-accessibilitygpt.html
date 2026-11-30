@@ -27,18 +27,17 @@
 
     
     <div class="top-header">
-        <div class="header-container container justify-content-between" >
+        <div class="header-container  align-content-center justify-content-between"  >
             
-            <div class=" align-items-center gap-8" style="display: inline-flex;">
-                <img style="width:28px; height:28px; border-radius: 50%;" src="img/Profile.png">
-                <h5>Leo Denega</h5>
-            </div>
+            <a href="index.html" class="btn-header"><img style="width:28px; height:28px; border-radius: 50%;" src="img/Profile.png">
+            <h5>Leo Denega</h5></a>
             
-            <div class="flex-div align-items-center gap-16" >
-               
-                
-                <a href="index.html" class="mil-link-lg" >Go back Home</a>
-                
+            
+            
+            
+            <div class=" gap-4" style="display: inline-flex;">
+                <button onclick="openModal('modal1')" class="mil-link-lg">About</button>
+                <button onclick="openModal('modal3')" class="mil-link-lg">Approach</button>
             </div>
 
         
@@ -55,9 +54,13 @@
             <img src="img/work/gradients/results-accessibility.png" alt="image">
         </div>
 
-        <div class="title-group">
+        <div class="mil-mb-15 align-items-center gap-8 flex-div">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1c1c1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles preview-icon"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+            <h6>Other Projects <span class="muted-text">/ Competition</span></h6>
+        </div>
+
+        <div class="title-group col-lg-8">
             <h1>AccessibilityGPT</h1>
-            <h3 >A thinking partner for accessible product decisions</h3>
             <p>An AI assistant that helps designers apply WCAG guidelines to real product scenarios, explore possible solutions, and make more informed accessibility decisions.</p>
 
             <div >

@@ -636,6 +636,7 @@ link
   color: #1c1c1c95;
   text-decoration: underline;
   height: 18px;
+  text-align: left;
 }
 
 .mil-link:hover {
@@ -804,6 +805,7 @@ button
 }
 
 
+
 .btn-blur-icon {
   
   bottom: 24px;
@@ -848,6 +850,21 @@ button
   color: #fff;
 
   
+}
+
+.btn-header{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-header:hover{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  h5{
+    color: #1c1c1c80;
+  }
 }
 
 
@@ -1975,7 +1992,7 @@ blog
 
 .tag-group{
   padding-bottom: 16px;
-  padding-top: 16px;
+  padding-top: 4px;
 }
 
 
@@ -2182,12 +2199,12 @@ footer
 .footer-content{
   
   display: flex;
-  height: fit-content;
+  min-height: 48px;
   padding: 8px 32px;
   justify-content: space-between;
   align-items: center;
   background-color: #fff;
-
+ 
   h2{
     margin-bottom: 8px;
     width: max-content;
@@ -2468,7 +2485,9 @@ portfolio
   gap: 16px;
   padding: 0px 32px;
 
-  
+  div{
+    cursor: pointer;
+  }
 
   
 }
@@ -2876,15 +2895,15 @@ portfolio
 } 
 
 .card-lp {
-  
-  min-height: 64px;
+  display: flex;
+  min-height: 32px;
   z-index: 999;
   min-width: 0;
   background-color: #ffffff;
   width: 100%;
-  margin-bottom:16px;
-  left: 120%;
+  margin-bottom:8px;
 
+  justify-content: space-between;
   h4{
     line-height: 90%;
     overflow: visible;
@@ -2897,8 +2916,9 @@ portfolio
   }
   div{
     align-items: center;
-    width: 100%;
+    width: fit-content;
   }
+  
   
 }  
 
@@ -2934,20 +2954,44 @@ portfolio
 
 
 .card-stats{
-  border-left: solid 1px #1c1c1c20;
-  padding-left:20px;
+  border: solid 1px #2456F530;
+  padding:12px 16px;
   gap:8px;
-  justify-content: space-between;
   width: 100%;
   height: fit-content;
+  display: flex;
+  border-radius: 24px;
+  background-color: #2456F510;
+  max-width: 280px;
+  
 
   
   p{
     font-size:14px;
     line-height:14px;
+    font-weight: 400;
   }
   h6{
     font-weight: 600;
+    font-size: 20px;
+    color: #2456F5;
+  }
+
+  svg{
+    display: block;
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px;
+  min-height: 24px;
+  max-width: 24px;
+  max-height: 24px;
+  flex: 0 0 24px;
+  stroke: #2456F5;
+  }
+
+  path{
+    max-height: 32px;
+    max-width: 32px;
   }
   
 
@@ -2955,9 +2999,8 @@ portfolio
 
 @media screen and (max-width: 768px) {
   .card-stats{
-    padding-left:12px;
-    margin-left:12px;
-
+    margin-bottom:8px;
+    max-width:none;
   }
   .card-lp{
     height: fit-content;
@@ -2965,12 +3008,14 @@ portfolio
     flex-direction: column;
     
     img{
-      width: 32px;
-      height:32px
+      width: 40px;
+      height:40px;
+      margin-bottom: 8px;
     }
 
     div{
       justify-content: start;
+      width: 100%;
     }
     button{
       margin-bottom: 12px;
