@@ -4160,17 +4160,18 @@ carousel
 .carousel {
 z-index: -1;
 width: 100%;
-background-image: radial-gradient(circle, rgba(12, 14, 18, 0.14) 1px, transparent 1px);
+background-image: radial-gradient(circle, rgba(#1c1c1c) 1px, transparent 1px);
 
 border-radius: 32px;
 border: #1c1c1c20 solid 1px;
-background-color: #1c1c1c05;
+background-color: #1c1c1c70;
 background-image: radial-gradient(circle, rgba(28, 28, 28, 0.13) 1px, transparent 1.4px);
     background-size: 24px 24px;
     background-position: center top;
 
 
 overflow-y: hidden;
+
 }
 
 .track {
@@ -4180,7 +4181,7 @@ overflow-x: visible;
 overscroll-behavior-y: contain;
 -webkit-overflow-scrolling: touch;
 min-height: 280px;
-padding: 32px;
+padding: 80px 32px 32px 32px;
 }
 
 .drag{
