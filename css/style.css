@@ -1883,8 +1883,15 @@ blog
   h5{
     color: #ffffff;
     margin-bottom: 8px;
+    width: 100%;
   }
-  
+  .inner-div{
+    gap:0px;
+    display: flex;
+    gap:8px;
+    align-items: center;
+    justify-content: space-between;
+  }
 
   
 }
@@ -1901,6 +1908,15 @@ blog
 @media screen and (max-width: 768px) {
   .blur-container {
   opacity: 100%;
+  
+  
+  .inner-div{
+    gap:0px;
+    display: inline-flex;
+    gap:8px;
+    align-items: center;
+    justify-content: space-between;
+  }
     
   }
 }
